@@ -27,7 +27,7 @@
 </p>
 
 - **Claude Certified Architect - Professional**, Anthropic, November 2026 ([verify on Credly](https://www.credly.com/badges/70e2960d-9611-4891-bbb3-0ea1ffe7123b))
-- **Claude Certified Architect - Foundations**, Anthropic, November 2026, scored 960 / 1000 ([verify on Credly](https://www.credly.com/badges/e34bfc60-3b3c-490c-86c6-2c40be9de8fc))
+- **Claude Certified Architect - Foundations**, Anthropic, November 2026
 
 ## Agents, MCP and LLMs
 
@@ -95,8 +95,3 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-## &#x1f4c8; GitHub Stats
-[![GitHub Stats](assets/github-stats.svg)](https://github.com/yelnady)
-
-Includes private repositories, as counts only. Refreshed daily by `.github/workflows/stats.yml`.
