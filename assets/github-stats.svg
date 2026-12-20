@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="205" viewBox="0 0 495 205" role="img" aria-label="GitHub stats">
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:18px;font-weight:600;fill:#fff}.l{font-size:13px;fill:#c9cacc}.n{font-size:20px;font-weight:700;fill:#fff}</style>
+<rect x="0.5" y="0.5" width="494" height="204" rx="4.5" fill="#1d1f21" stroke="#e4e2e2"/>
+<text class="t" x="25" y="35">Yusuf Elnady&#x27;s GitHub Stats</text>
+<circle cx="29" cy="74" r="4" fill="#2bbc8a"/>
+<text class="n" x="43" y="80">39</text>
+<text class="l" x="43" y="97">Total stars earned</text>
+<circle cx="29" cy="116" r="4" fill="#2bbc8a"/>
+<text class="n" x="43" y="122">2,128</text>
+<text class="l" x="43" y="139">Commits (last year)</text>
+<circle cx="29" cy="158" r="4" fill="#2bbc8a"/>
+<text class="n" x="43" y="164">2,138</text>
+<text class="l" x="43" y="181">Contributions (last year)</text>
+<circle cx="264" cy="74" r="4" fill="#2bbc8a"/>
+<text class="n" x="278" y="80">25</text>
+<text class="l" x="278" y="97">Pull requests</text>
+<circle cx="264" cy="116" r="4" fill="#2bbc8a"/>
+<text class="n" x="278" y="122">4</text>
+<text class="l" x="278" y="139">Issues</text>
+<circle cx="264" cy="158" r="4" fill="#2bbc8a"/>
+<text class="n" x="278" y="164">57</text>
+<text class="l" x="278" y="181">Repositories</text>
+</svg>
