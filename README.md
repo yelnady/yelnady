@@ -59,4 +59,4 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ## &#x1f4c8; GitHub Stats
-[![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=yelnady&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21)](https://github.com/yelnady)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yelnady&show_icons=true&line_height=27&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21)](https://github.com/yelnady)
