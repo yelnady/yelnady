@@ -19,6 +19,16 @@
 ![](https://komarev.com/ghpvc/?username=yelnady)
 
 
+## 🎓 Certifications
+
+<p>
+  <a href="https://www.credly.com/badges/70e2960d-9611-4891-bbb3-0ea1ffe7123b"><img src="assets/claude-architect-professional.png" alt="Claude Certified Architect - Professional (Anthropic, November 2026)" width="260"></a>
+  <a href="https://www.credly.com/badges/e34bfc60-3b3c-490c-86c6-2c40be9de8fc"><img src="assets/claude-architect-foundations.png" alt="Claude Certified Architect - Foundations (Anthropic, November 2026)" width="260"></a>
+</p>
+
+- **Claude Certified Architect - Professional**, Anthropic, November 2026 ([verify on Credly](https://www.credly.com/badges/70e2960d-9611-4891-bbb3-0ea1ffe7123b))
+- **Claude Certified Architect - Foundations**, Anthropic, November 2026, scored 960 / 1000 ([verify on Credly](https://www.credly.com/badges/e34bfc60-3b3c-490c-86c6-2c40be9de8fc))
+
 ## Agents and LLMs
 
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
